@@ -1,0 +1,1 @@
+Basically, Akka is suitable for microservices architecture and implement a lot of components that support microservices
