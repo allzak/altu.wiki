@@ -1,3 +1,3 @@
 SonarCube
 
-Sonar Cloud Project URL - https://sonarcloud.io/organizations/allzak/projects
+Sonar Cloud Project Dashboard URL - https://sonarcloud.io/dashboard/index/io.github.allzak:akka-microservices
